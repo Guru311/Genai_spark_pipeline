@@ -79,6 +79,11 @@ target/
 # Jupyter Notebook
 .ipynb_checkpoints
 
+# Generated pipeline data
+data/raw/*.csv
+data/raw/*.parquet
+data/processed/*/
+
 # IPython
 profile_default/
 ipython_config.py
